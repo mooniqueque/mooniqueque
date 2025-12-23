@@ -33,4 +33,3 @@ I am exploring in the tech world so my knowledge won't be limited in web develop
 
 # Experience
 >>>Work in Progress>>> Comeback Next Week XD>>>
-| Paragraph | Text |
