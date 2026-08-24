@@ -5,7 +5,7 @@
 <div align="center">
 
   # ─୨ৎ─ Hello, Strangers! I'm *Monique*  ─୨ৎ─
-  ✮⋆˙**BSIT Student | Aspiring Front-end Developer | Website development Enthusiast | UI/UX Designer**✮⋆˙ 
+  ✮⋆Application Support Specialist | Front-end Developer | Website developer | UI/UX Designer**✮⋆
   <br>
   <br>
   ![](https://komarev.com/ghpvc/?username=mooniqueque&label=PROFILE+VIEWS&color=ff69b4&style=for-the-badge)
